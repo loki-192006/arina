@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Arina Dance Studio | Premium Dance Classes in Thoothukudi</title>
+  <meta name="description" content="Arina Dance Studio – Thoothukudi's premier dance academy offering kids dance classes, Zumba, fitness dance, and performance training. Book your free trial today." />
+  <meta name="keywords" content="dance studio Thoothukudi, kids dance classes, Zumba classes, dance academy Tamil Nadu, Arina dance" />
+  <meta property="og:title" content="Arina Dance Studio | Premium Dance Classes in Thoothukudi" />
+  <meta property="og:description" content="Where passion meets performance. Join Thoothukudi's most vibrant dance studio for kids, students, and women." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="arina1.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- LOADING SCREEN -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <img src="Screenshot_20260419_102815_jpg.jpeg" alt="Arina" class="loader-img" />
+      </div>
+      <div class="loader-bar"><span></span></div>
+      <p class="loader-tagline">Thoothukudi's Premium Dance Studio</p>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">
+        <img src="Screenshot_20260419_102815_jpg.jpeg" alt="Arina Dance Studio" />
+        <span>Arina <em>Dance Studio</em></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#classes">Classes</a></li>
+        <li><a href="#why-us">Why Us</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="https://wa.me/919361211286?text=Hi%2C%20I%20want%20to%20book%20a%20free%20trial%20class%20at%20Arina%20Dance%20Studio" target="_blank" class="nav-cta">Book Trial Class</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="hero-media">
+      <video autoplay muted loop playsinline preload="auto"
+        poster="arina1.webp"
+        class="hero-video">
+        <source src="SaveClip_App_AQMuobBd06jX0ok_iFVXXgh9G-32XXdXH9Dctp02FVy9ffb6MN6wbYxQObKQvnDXbA6QvyWsl5usaMeYhHZu-wic.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-overlay"></div>
+      <div class="hero-vignette"></div>
+    </div>
+    <canvas id="particleCanvas"></canvas>
+    <div class="hero-content reveal">
+      <div class="hero-eyebrow">
+        <span class="eyebrow-dot"></span>
+        Thoothukudi's Finest Dance Studio
+        <span class="eyebrow-dot"></span>
+      </div>
+      <h1 class="hero-title">
+        Where Passion<br /><em>Meets Performance</em>
+      </h1>
+      <p class="hero-sub">
+        Discover joy, confidence, and artistry through dance.<br class="br-desk" />
+        Classes for kids, students, and women — all skill levels welcome.
+      </p>
+      <div class="hero-actions">
+        <a href="https://wa.me/919361211286?text=Hi%2C%20I%20want%20to%20book%20a%20free%20trial%20class" target="_blank" class="btn btn-gold">
+          <span>Book Free Trial</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#gallery" class="btn btn-ghost">
+          <span>View Gallery</span>
+        </a>
+      </div>
+      <div class="hero-chips">
+        <div class="chip">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          5.0 Rated
+        </div>
+        <div class="chip">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          Kids & Women Batches
+        </div>
+        <div class="chip">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          Performance-Focused Training
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- STATS STRIP -->
+  <section class="stats-strip">
+    <div class="stats-inner">
+      <div class="stat-item reveal">
+        <div class="stat-num" data-target="200">0</div>
+        <div class="stat-plus">+</div>
+        <div class="stat-label">Happy Students</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item reveal">
+        <div class="stat-num" data-target="50">0</div>
+        <div class="stat-plus">+</div>
+        <div class="stat-label">Performances</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item reveal">
+        <div class="stat-num" data-target="100">0</div>
+        <div class="stat-plus">%</div>
+        <div class="stat-label">Passion & Energy</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item reveal">
+        <div class="stat-num stat-decimal" data-target="5">0</div>
+        <div class="stat-plus">.0 ★</div>
+        <div class="stat-label">Studio Rating</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <div class="about-inner container">
+      <div class="about-media reveal">
+        <div class="about-img-frame">
+          <img src="arina1.webp" alt="Arina Dance Studio students" class="about-img" />
+          <div class="about-img-glow"></div>
+        </div>
+        <div class="about-badge">
+          <span class="badge-num">5.0</span>
+          <span class="badge-text">Studio<br/>Rating</span>
+          <svg viewBox="0 0 24 24" fill="currentColor" class="badge-star"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+      </div>
+      <div class="about-content reveal">
+        <div class="section-eyebrow">Our Story</div>
+        <h2 class="section-title">A Place Where Talent,<br /><em>Confidence & Joy</em><br />Come Alive</h2>
+        <p class="about-text">
+          Arina Dance Studio is a vibrant, energetic dance space in the heart of Thoothukudi where kids, students, and women discover the joy of movement. Founded with a single belief — that every person carries a dancer within — we've built a space that nurtures talent, builds confidence, and creates unforgettable stage memories.
+        </p>
+        <p class="about-text">
+          Our teaching philosophy blends technical discipline with expressive freedom. Students don't just learn steps — they develop stage presence, body awareness, teamwork, and a genuine love for performance. Parents trust us because we make every child feel seen, celebrated, and capable.
+        </p>
+        <div class="about-features">
+          <div class="about-feat"><span class="feat-icon">✦</span> Confidence Building</div>
+          <div class="about-feat"><span class="feat-icon">✦</span> Stage Presence</div>
+          <div class="about-feat"><span class="feat-icon">✦</span> Safe Environment</div>
+          <div class="about-feat"><span class="feat-icon">✦</span> Real Performances</div>
+        </div>
+        <a href="https://wa.me/919361211286?text=Hi%2C%20I%20want%20to%20know%20more%20about%20Arina%20Dance%20Studio" target="_blank" class="btn btn-gold">
+          <span>Talk to Us</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLASSES -->
+  <section id="classes" class="classes">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-eyebrow">Programs</div>
+        <h2 class="section-title">Classes Designed for<br /><em>Every Dancer</em></h2>
+        <p class="section-sub">From tiny toddlers to confident women — we have a class crafted for you.</p>
+      </div>
+      <div class="classes-grid">
+
+        <div class="class-card reveal" style="--delay:0.05s">
+          <div class="class-card-glow"></div>
+          <div class="class-icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="32" cy="14" r="8"/><path d="M20 60V44c0-6.6 5.4-12 12-12s12 5.4 12 12v16"/>
+              <path d="M14 36l6 8M50 36l-6 8"/>
+            </svg>
+          </div>
+          <div class="class-tag">Ages 4–15</div>
+          <h3>Kids Dance Classes</h3>
+          <p>A joyful, high-energy class where children explore rhythm, movement, and expression — building confidence with every step.</p>
+          <ul class="class-perks">
+            <li>Foundation movements & technique</li>
+            <li>Stage performance opportunities</li>
+            <li>Builds discipline & confidence</li>
+          </ul>
+          <a href="https://wa.me/919361211286?text=Hi%2C%20I%27m%20interested%20in%20Kids%20Dance%20Classes" target="_blank" class="btn-card">Enquire Now →</a>
+        </div>
+
+        <div class="class-card reveal" style="--delay:0.1s">
+          <div class="class-card-glow"></div>
+          <div class="class-icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M32 8c6 0 12 4 14 10s0 14-6 18-12 2-16-2-6-10-4-16 6-10 12-10z"/>
+              <path d="M20 48c2-4 6-8 12-8s10 4 12 8"/>
+              <path d="M10 60c4-8 12-12 22-12s18 4 22 12"/>
+            </svg>
+          </div>
+          <div class="class-tag">Women & Girls</div>
+          <h3>Zumba & Fitness Dance</h3>
+          <p>A fun, empowering fitness experience combining energetic dance routines with feel-good music. Burn calories and love every moment.</p>
+          <ul class="class-perks">
+            <li>Full body workout through dance</li>
+            <li>Stress relief & positive energy</li>
+            <li>All fitness levels welcome</li>
+          </ul>
+          <a href="https://wa.me/919361211286?text=Hi%2C%20I%27m%20interested%20in%20Zumba%20Fitness%20Dance" target="_blank" class="btn-card">Enquire Now →</a>
+        </div>
+
+        <div class="class-card reveal" style="--delay:0.15s">
+          <div class="class-card-glow"></div>
+          <div class="class-icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M20 12c0 0 4 6 12 6s12-6 12-6"/>
+              <path d="M16 30c0-8 7-14 16-14s16 6 16 14"/>
+              <path d="M12 56c2-10 10-18 20-18s18 8 20 18"/>
+            </svg>
+          </div>
+          <div class="class-tag">Girls & Women</div>
+          <h3>Girls Dance Batches</h3>
+          <p>Exclusive batches for girls and women in a safe, supportive space. Classical, folk, and contemporary styles — learn what speaks to your soul.</p>
+          <ul class="class-perks">
+            <li>Safe, encouraging space</li>
+            <li>Beginner to advanced levels</li>
+            <li>Cultural & contemporary styles</li>
+          </ul>
+          <a href="https://wa.me/919361211286?text=Hi%2C%20I%27m%20interested%20in%20Girls%20Dance%20Batches" target="_blank" class="btn-card">Enquire Now →</a>
+        </div>
+
+        <div class="class-card reveal" style="--delay:0.2s">
+          <div class="class-card-glow"></div>
+          <div class="class-icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+              <polygon points="32,8 36,22 52,22 40,32 44,48 32,38 20,48 24,32 12,22 28,22"/>
+            </svg>
+          </div>
+          <div class="class-tag">All Ages</div>
+          <h3>Performance Training</h3>
+          <p>Intensive training focused on stage presence, synchronized group choreography, and polished performances for competitions and events.</p>
+          <ul class="class-perks">
+            <li>Stage & spotlight training</li>
+            <li>Competition preparation</li>
+            <li>Professional choreography</li>
+          </ul>
+          <a href="https://wa.me/919361211286?text=Hi%2C%20I%27m%20interested%20in%20Performance%20Training" target="_blank" class="btn-card">Enquire Now →</a>
+        </div>
+
+        <div class="class-card reveal" style="--delay:0.25s">
+          <div class="class-card-glow"></div>
+          <div class="class-icon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M8 48V28l24-20 24 20v20H8z"/>
+              <rect x="24" y="36" width="16" height="12"/>
+            </svg>
+          </div>
+          <div class="class-tag">Kids & Students</div>
+          <h3>Summer & Holiday Camps</h3>
+          <p>Make school breaks unforgettable. Intensive camp-style programs where students immerse in dance, make friends, and create memories.</p>
+          <ul class="class-perks">
+            <li>Full-day fun programmes</li>
+            <li>Multi-style exploration</li>
+            <li>Showcase at end of camp</li>
+          </ul>
+          <a href="https://wa.me/919361211286?text=Hi%2C%20I%27m%20interested%20in%20Summer%20Camp" target="_blank" class="btn-card">Enquire Now →</a>
+        </div>
+
+        <div class="class-card class-card-cta reveal" style="--delay:0.3s">
+          <div class="cta-card-inner">
+            <div class="cta-card-eyebrow">Not Sure Which Class?</div>
+            <h3>Book a Free<br /><em>Trial Class</em></h3>
+            <p>Come experience the energy of Arina before you decide. No commitment, just dance.</p>
+            <a href="https://wa.me/919361211286?text=Hi%2C%20I%20want%20to%20book%20a%20free%20trial%20class%20at%20Arina%20Dance%20Studio" target="_blank" class="btn btn-gold">
+              <span>WhatsApp Us</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section id="why-us" class="why-us">
+    <div class="why-bg-glow"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-eyebrow">Why Arina</div>
+        <h2 class="section-title">More Than Dance.<br /><em>A Transformation.</em></h2>
+        <p class="section-sub">Parents choose Arina because we deliver more than technique — we deliver growth.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card reveal" style="--delay:0.05s">
+          <div class="why-icon">🛡️</div>
+          <h3>Safe & Positive Environment</h3>
+          <p>Every child and student feels protected, respected, and encouraged here. Zero negativity, infinite support.</p>
+        </div>
+        <div class="why-card reveal" style="--delay:0.1s">
+          <div class="why-icon">🎭</div>
+          <h3>Real Stage Performances</h3>
+          <p>We don't just train — we perform. Students participate in real events, competitions, and shows.</p>
+        </div>
+        <div class="why-card reveal" style="--delay:0.15s">
+          <div class="why-icon">⚡</div>
+          <h3>Energetic & Fun Learning</h3>
+          <p>Classes are charged with positive energy. Students look forward to coming every single day.</p>
+        </div>
+        <div class="why-card reveal" style="--delay:0.2s">
+          <div class="why-icon">🌟</div>
+          <h3>Confidence Building</h3>
+          <p>We've watched countless shy students transform into bold, expressive performers. It's what we do best.</p>
+        </div>
+        <div class="why-card reveal" style="--delay:0.25s">
+          <div class="why-icon">🎯</div>
+          <h3>Beginner-Friendly</h3>
+          <p>Zero dance experience? Perfect. We love starting from scratch and watching the magic unfold step by step.</p>
+        </div>
+        <div class="why-card reveal" style="--delay:0.3s">
+          <div class="why-icon">🏆</div>
+          <h3>Award-Winning Training</h3>
+          <p>Our students have won at inter-college and city-level competitions. We train with purpose and precision.</p>
+        </div>
+      </div>
+      <div class="why-image-row reveal">
+        <img src="arina4.jpg" alt="Award ceremony" />
+        <img src="arina5.webp" alt="Competition winners" />
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="gallery-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-eyebrow">Gallery</div>
+        <h2 class="section-title">Moments That<br /><em>Define Us</em></h2>
+        <p class="section-sub">Real students. Real performances. Real joy.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item gi-tall reveal" data-type="image" data-src="arina3.webp">
+          <div class="gi-inner">
+            <img src="arina3.webp" alt="Traditional dance performance" loading="lazy" />
+            <div class="gi-overlay">
+              <span class="gi-label">Cultural Performance</span>
+              <span class="gi-zoom">↗</span>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-type="image" data-src="arina1.webp">
+          <div class="gi-inner">
+            <img src="arina1.webp" alt="Kids dance class" loading="lazy" />
+            <div class="gi-overlay">
+              <span class="gi-label">Kids Batch</span>
+              <span class="gi-zoom">↗</span>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-type="image" data-src="arina4.jpg">
+          <div class="gi-inner">
+            <img src="arina4.jpg" alt="Award ceremony" loading="lazy" />
+            <div class="gi-overlay">
+              <span class="gi-label">Award Ceremony</span>
+              <span class="gi-zoom">↗</span>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item gi-wide reveal" data-type="video" data-src="SaveClip_App_AQMuobBd06jX0ok_iFVXXgh9G-32XXdXH9Dctp02FVy9ffb6MN6wbYxQObKQvnDXbA6QvyWsl5usaMeYhHZu-wic.mp4">
+          <div class="gi-inner gi-video-thumb">
+            <video muted loop playsinline preload="none" poster="arina1.webp">
+              <source src="SaveClip_App_AQMuobBd06jX0ok_iFVXXgh9G-32XXdXH9Dctp02FVy9ffb6MN6wbYxQObKQvnDXbA6QvyWsl5usaMeYhHZu-wic.mp4" type="video/mp4" />
+            </video>
+            <div class="gi-overlay">
+              <span class="gi-label">Studio Reel</span>
+              <span class="gi-play">▶</span>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-item reveal" data-type="image" data-src="arina_2.webp">
+          <div class="gi-inner">
+            <img src="arina 2.webp" alt="Performance group" loading="lazy" />
+            <div class="gi-overlay">
+              <span class="gi-label">Competition</span>
+              <span class="gi-zoom">↗</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REEL SECTION -->
+  <section class="reel-section">
+    <div class="reel-inner container">
+      <div class="reel-content reveal">
+        <div class="section-eyebrow">Featured Reel</div>
+        <h2 class="section-title">Feel the Energy<br /><em>of Arina</em></h2>
+        <p>Every class is a stage. Every student is a performer. Watch what happens when passion meets proper training.</p>
+        <a href="https://wa.me/919361211286?text=Hi%2C%20I%20want%20to%20join%20the%20next%20batch%20at%20Arina%20Dance%20Studio" target="_blank" class="btn btn-gold">
+          <span>Join the Next Batch</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+      <div class="reel-video-wrap reveal">
+        <div class="reel-frame">
+          <video autoplay muted loop playsinline preload="auto" poster="arina1.webp">
+            <source src="SaveClip_App_AQMuobBd06jX0ok_iFVXXgh9G-32XXdXH9Dctp02FVy9ffb6MN6wbYxQObKQvnDXbA6QvyWsl5usaMeYhHZu-wic.mp4" type="video/mp4" />
+          </video>
+          <div class="reel-corner tl"></div>
+          <div class="reel-corner tr"></div>
+          <div class="reel-corner bl"></div>
+          <div class="reel-corner br"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews" class="reviews-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-eyebrow">Testimonials</div>
+        <h2 class="section-title">Words From Our<br /><em>Dance Families</em></h2>
+      </div>
+      <div class="reviews-track-wrap">
+        <div class="reviews-track" id="reviewsTrack">
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"My daughter was very shy before joining Arina. Within 3 months, she performed on stage in front of 500 people. I cried watching her confidence. This studio changed her life."</p>
+            <div class="review-author">
+              <div class="review-avatar">P</div>
+              <div>
+                <div class="review-name">Priya Krishnan</div>
+                <div class="review-role">Parent of 8-year-old</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"The Zumba classes are absolutely electric. The trainer's energy is contagious — I've never been fitter or happier. Best decision I made this year."</p>
+            <div class="review-author">
+              <div class="review-avatar">M</div>
+              <div>
+                <div class="review-name">Meenakshi S.</div>
+                <div class="review-role">Zumba Batch Student</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"My son joined the summer camp not knowing a single dance move. By the end, he was performing a full group routine. The teaching here is patient, fun, and incredibly effective."</p>
+            <div class="review-author">
+              <div class="review-avatar">R</div>
+              <div>
+                <div class="review-name">Rajesh Kumar</div>
+                <div class="review-role">Parent of 10-year-old</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"I joined the girls batch as a complete beginner and honestly feared being judged. But the atmosphere here is so warm and non-judgmental. I look forward to every class."</p>
+            <div class="review-author">
+              <div class="review-avatar">A</div>
+              <div>
+                <div class="review-name">Anitha R.</div>
+                <div class="review-role">Girls Batch Student</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Our team from Arina won the inter-college dance competition. The preparation, the choreography, the discipline — everything was top class. Proud to be an Arina dancer."</p>
+            <div class="review-author">
+              <div class="review-avatar">K</div>
+              <div>
+                <div class="review-name">Karthik Vel</div>
+                <div class="review-role">College Performance Batch</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"Worth every rupee. My daughter's posture, coordination, and self-esteem have all improved dramatically. The trainers genuinely care about each child's growth."</p>
+            <div class="review-author">
+              <div class="review-avatar">S</div>
+              <div>
+                <div class="review-name">Sudha Lakshmi</div>
+                <div class="review-role">Parent of 12-year-old</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <div class="reviews-nav">
+        <button class="rev-btn" id="revPrev">←</button>
+        <button class="rev-btn" id="revNext">→</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTAGRAM -->
+  <section class="instagram-section">
+    <div class="container">
+      <div class="insta-inner reveal">
+        <div class="insta-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+          </svg>
+        </div>
+        <div class="insta-content">
+          <h2>Follow Our Journey on<br /><em>Instagram</em></h2>
+          <p>Behind-the-scenes moments, performance highlights, student transformations, and class updates — all on our Instagram.</p>
+          <a href="https://instagram.com/arinadstudio" target="_blank" class="btn btn-insta">
+            <span>@arinadstudio</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA BANNER -->
+  <section class="final-cta">
+    <div class="final-cta-bg">
+      <img src="arina3.webp" alt="" aria-hidden="true" />
+      <div class="final-cta-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="final-cta-content reveal">
+        <div class="section-eyebrow">Begin Today</div>
+        <h2 class="final-cta-title">Let Your Child Shine With<br /><em>Confidence, Rhythm & Joy</em></h2>
+        <p>The stage is waiting. Your first class is free. There's nothing to lose — and everything to discover.</p>
+        <div class="final-cta-btns">
+          <a href="https://wa.me/919361211286?text=Hi%2C%20I%20want%20to%20book%20a%20free%20trial%20class%20at%20Arina%20Dance%20Studio" target="_blank" class="btn btn-gold btn-lg">
+            <svg viewBox="0 0 24 24" fill="currentColor" class="whatsapp-icon"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.999 2C6.48 2 2 6.48 2 12c0 1.874.49 3.638 1.346 5.17L2 22l4.93-1.33C8.42 21.55 10.165 22 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm0 18.182c-1.66 0-3.22-.458-4.558-1.247l-.325-.196-3.022.816.83-3.023-.213-.341C3.74 14.97 3.182 13.55 3.182 12c0-4.854 3.964-8.818 8.818-8.818S20.818 7.146 20.818 12 16.854 20.182 12 20.182z"/></svg>
+            <span>WhatsApp Enquiry</span>
+          </a>
+          <a href="tel:+919361211286" class="btn btn-outline-gold btn-lg">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16l.27.92z"/></svg>
+            <span>Call Now</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-eyebrow">Contact</div>
+        <h2 class="section-title">Find Us in<br /><em>Thoothukudi</em></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-block">
+            <div class="contact-ico">📍</div>
+            <div>
+              <h4>Studio Address</h4>
+              <p>Top Floor, Eagle Book Centre,<br />Chidambaranagar Main Rd, Subbiah Puram,<br />Thoothukudi, Tamil Nadu 628008</p>
+            </div>
+          </div>
+          <div class="contact-block">
+            <div class="contact-ico">📞</div>
+            <div>
+              <h4>Phone</h4>
+              <p><a href="tel:+919361211286">93612 11286</a></p>
+            </div>
+          </div>
+          <div class="contact-block">
+            <div class="contact-ico">📸</div>
+            <div>
+              <h4>Instagram</h4>
+              <p><a href="https://instagram.com/arinadstudio" target="_blank">@arinadstudio</a></p>
+            </div>
+          </div>
+          <div class="contact-actions">
+            <a href="https://maps.google.com/?q=Top+Floor+Eagle+book+centre+Chidambaranagar+Main+Rd+Subbiah+Puram+Thoothukudi+Tamil+Nadu+628008" target="_blank" class="btn btn-ghost btn-sm">
+              <span>Open in Maps</span>
+            </a>
+            <a href="https://wa.me/919361211286" target="_blank" class="btn btn-gold btn-sm">
+              <span>WhatsApp</span>
+            </a>
+            <a href="tel:+919361211286" class="btn btn-ghost btn-sm">
+              <span>Call Now</span>
+            </a>
+          </div>
+        </div>
+        <div class="contact-map reveal">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3937.0!2d78.1452!3d8.7642!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zOcKwNDUnMzEuMSJOIDc4wrAwOCc0Mi43IkU!5e0!3m2!1sen!2sin!4v1713000000000!5m2!1sen!2sin"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Arina Dance Studio Location">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-glow"></div>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="Screenshot_20260419_102815_jpg.jpeg" alt="Arina Dance Studio" class="footer-logo" />
+          <p>Thoothukudi's premium dance studio — where every movement tells a story and every student becomes a performer.</p>
+          <div class="footer-social">
+            <a href="https://instagram.com/arinadstudio" target="_blank" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://wa.me/919361211286" target="_blank" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.999 2C6.48 2 2 6.48 2 12c0 1.874.49 3.638 1.346 5.17L2 22l4.93-1.33C8.42 21.55 10.165 22 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm0 18.182c-1.66 0-3.22-.458-4.558-1.247l-.325-.196-3.022.816.83-3.023-.213-.341C3.74 14.97 3.182 13.55 3.182 12c0-4.854 3.964-8.818 8.818-8.818S20.818 7.146 20.818 12 16.854 20.182 12 20.182z"/></svg>
+            </a>
+            <a href="tel:+919361211286" aria-label="Phone">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.6 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16l.27.92z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#classes">Classes</a></li>
+            <li><a href="#why-us">Why Us</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Classes</h4>
+          <ul>
+            <li><a href="#classes">Kids Dance</a></li>
+            <li><a href="#classes">Zumba Fitness</a></li>
+            <li><a href="#classes">Girls Batches</a></li>
+            <li><a href="#classes">Performance Training</a></li>
+            <li><a href="#classes">Summer Camps</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p>Top Floor, Eagle Book Centre,<br />Chidambaranagar Main Rd,<br />Thoothukudi, TN 628008</p>
+          <p><a href="tel:+919361211286">93612 11286</a></p>
+          <p><a href="https://instagram.com/arinadstudio" target="_blank">@arinadstudio</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Arina Dance Studio, Thoothukudi. All rights reserved.</p>
+        <p class="footer-rating">⭐ 5.0 Rated Studio in Thoothukudi</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true">
+    <button class="lightbox-close" id="lightboxClose">✕</button>
+    <button class="lightbox-nav lb-prev" id="lbPrev">‹</button>
+    <button class="lightbox-nav lb-next" id="lbNext">›</button>
+    <div class="lightbox-content" id="lightboxContent"></div>
+  </div>
+
+  <!-- FLOATING WA BUTTON -->
+  <a href="https://wa.me/919361211286?text=Hi%2C%20I%20want%20to%20know%20more%20about%20Arina%20Dance%20Studio" target="_blank" class="wa-float" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.999 2C6.48 2 2 6.48 2 12c0 1.874.49 3.638 1.346 5.17L2 22l4.93-1.33C8.42 21.55 10.165 22 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm0 18.182c-1.66 0-3.22-.458-4.558-1.247l-.325-.196-3.022.816.83-3.023-.213-.341C3.74 14.97 3.182 13.55 3.182 12c0-4.854 3.964-8.818 8.818-8.818S20.818 7.146 20.818 12 16.854 20.182 12 20.182z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
